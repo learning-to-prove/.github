@@ -22,3 +22,9 @@ Federal University of ABC (UFABC), Brazil.
 ## Funding
 
 This research initiative includes activities supported by the São Paulo Research Foundation (FAPESP). Process Number #2025/15917-4.
+
+### Research Documentation
+
+- 📚 [Research Notes](https://github.com/learning-to-prove/research-notes) —
+  Research questions, literature review, experimental pipelines,
+  and scientific roadmap for the Learning to Prove project.
