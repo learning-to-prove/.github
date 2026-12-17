@@ -15,10 +15,6 @@ Our research explores the development of automated theorem provers, machine lear
 
 Our software projects, experimental tools, and datasets will be made available through the repositories of this organization as they are developed and released.
 
-## Research Documentation
-
-- 📚 [Research Notes](https://github.com/learning-to-prove/research-notes) — Research questions, literature review, experimental pipelines, and scientific roadmap for the Learning to Prove project.
-
 ## Institution
 
 Federal University of ABC (UFABC), Brazil.
@@ -26,3 +22,7 @@ Federal University of ABC (UFABC), Brazil.
 ## Funding
 
 This research initiative includes activities supported by the São Paulo Research Foundation (FAPESP). Process Number #2025/15917-4.
+
+## Research Documentation
+
+- 📚 [Research Notes](https://github.com/learning-to-prove/research-notes) — Research questions, literature review, experimental pipelines, and scientific roadmap for the Learning to Prove project.
